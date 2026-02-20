@@ -1,0 +1,4 @@
+$ git init
+$ git add first.html
+$ git Status
+$ git commit -m "This is first file" // give message why add(ရှင်းအောင်ရေး)
